@@ -1,0 +1,5 @@
+{
+  "name": "CodeMigrator AI",
+  "description": "An autonomous legacy code modernization agent that analyzes, architecturally designs, generates, and verifies code migrations using Gemini 3.",
+  "requestFramePermissions": []
+}
